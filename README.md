@@ -1,5 +1,11 @@
 # ⚡ The Debian KDE Rice Bible
 
+[![Vercel](https://img.shields.io/badge/Vercel-live-000000?logo=vercel&logoColor=white)](https://debian-kde-rice-bible.vercel.app/) ![Debian](https://img.shields.io/badge/Debian-13_Trixie-A81D33?logo=debian&logoColor=white) ![KDE Plasma](https://img.shields.io/badge/KDE_Plasma-6.3-1D99F3?logo=kdeplasma&logoColor=white) ![Tools](https://img.shields.io/badge/Tools-100%25_FOSS-2EA44F)
+
+<p align="center">
+  <img src="docs/screenshot.png" width="90%" alt="Debian KDE Rice Bible: section sidebar and the 60-minute glow-up TL;DR">
+</p>
+
 Oct 30, 2026 · @Arihant Jain
 
 ## 00 // TL;DR: The 60-Minute Glow-Up
